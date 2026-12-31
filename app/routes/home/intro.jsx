@@ -132,6 +132,15 @@ export function Intro({ id, sectionRef, scrollIndicatorHidden, ...rest }) {
                 <span><strong>8</strong> repositories</span>
               </div>
             </header>
+            <video
+              className={styles.mascot}
+              src="/mascot/mascot-loop.webm"
+              autoPlay
+              loop
+              muted
+              playsInline
+              aria-hidden
+            />
             <RouterLink
               to="/#project-1"
               className={styles.scrollIndicator}
