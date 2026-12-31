@@ -1,11 +1,17 @@
 {
   "name": "Neeraj Singh",
   "role": "Java Backend Developer",
-  "disciplines": ["Java", "Spring Boot", "DSA", "System Design", "Backend"],
-  "url": "https://neeraj-portfolio.pages.dev",
+  "disciplines": [
+    "Java",
+    "Spring Boot",
+    "DSA",
+    "System Design",
+    "Backend"
+  ],
+  "url": "https://portfolio-bz9.pages.dev",
   "twitter": "",
   "figma": "",
   "github": "Neeraj-singh21",
   "repo": "https://github.com/Neeraj-singh21/My_porfolio",
-  "ascii": "__  __  __\n\u005C \u005C \u005C \u005C \u005C\u2215\n \u005C \u005C\u2215\u005C \u005C\n  \u005C\u2215  \u005C\u2215\n"
+  "ascii": "__  __  __\n\\ \\ \\ \\ \\\u2215\n \\ \\\u2215\\ \\\n  \\\u2215  \\\u2215\n"
 }
