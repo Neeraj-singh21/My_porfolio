@@ -110,6 +110,27 @@ export function Intro({ id, sectionRef, scrollIndicatorHidden, ...rest }) {
                   ))}
                 </div>
               </Heading>
+              <p className={styles.tagline} data-visible={visible}>
+                Building reliable backend systems with Java and Spring Boot.
+              </p>
+              <div className={styles.actions} data-visible={visible}>
+                <RouterLink to="/#project-1" className={styles.primaryAction} onClick={handleScrollClick}>
+                  View projects
+                </RouterLink>
+                <a
+                  className={styles.secondaryAction}
+                  href={`https://github.com/${config.github}`}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  GitHub
+                </a>
+              </div>
+              <div className={styles.stats} data-visible={visible}>
+                <span><strong>77</strong> contributions</span>
+                <span><strong>23</strong> day streak</span>
+                <span><strong>8</strong> repositories</span>
+              </div>
             </header>
             <RouterLink
               to="/#project-1"

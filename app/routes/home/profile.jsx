@@ -21,15 +21,15 @@ const ProfileText = ({ visible, titleId }) => (
       <DecoderText text="Hi there" start={visible} delay={500} />
     </Heading>
     <Text className={styles.description} data-visible={visible} size="l" as="p">
-    I’m Neeraj, currently working as a Java Developer at Cognizant.
-     My projects range from backend Java development to web design, 
-     with a solid understanding of Java. Recently, I’ve been diving into animation.js, which I used to build my portfolio.
-      My passion for coding drives me to constantly learn and explore new technologies.
+    I’m Neeraj, a Java backend developer. I build reliable backend
+     systems with Java and Spring Boot, and I am currently creating a
+     three-stage Java project series that takes beginner developers from
+     core Java to JDBC, MySQL and clean architecture.
     </Text>
     <Text className={styles.description} data-visible={visible} size="l" as="p">
-    In my free time, I enjoy writing poetry and playing video games. 
-    I’m always eager to tackle new projects and discover cutting-edge tools,
-     so feel free to reach out if you’d like to collaborate!
+    I practice DSA daily and study system design deeply. In my free
+     time, I enjoy writing poetry and playing video games. Feel free to
+     reach out if you would like to collaborate!
     </Text>
   </Fragment>
 );
@@ -85,7 +85,7 @@ export const Profile = ({ id, visible, sectionRef }) => {
                   width={960}
                   height={1280}
                   sizes={`(max-width: ${media.mobile}px) 100vw, 480px`}
-                  alt="Me smiling like a goofball at the Qwilr office in Sydney"
+                  alt="Neeraj Singh"
                 />
                 <svg className={styles.svg} data-visible={visible} viewBox="0 0 136 766">
                   <use href={`${katakana}#katakana-profile`} />

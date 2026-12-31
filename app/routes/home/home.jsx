@@ -41,8 +41,8 @@ export const links = () => {
 
 export const meta = () => {
   return baseMeta({
-    title: 'Designer + Developer',
-    description: `Design portfolio of ${config.name} — a product designer working on web & mobile apps with a focus on motion, experience design, and accessibility.`,
+    title: 'Java Backend Developer',
+    description: `Portfolio of ${config.name} — Java backend developer building reliable systems with Java, Spring Boot, DSA and system design.`,
   });
 };
 
@@ -103,13 +103,13 @@ export const Home = () => {
         sectionRef={projectOne}
         visible={visibleSections.includes(projectOne.current)}
         index={1}
-        title="Designing my own coding odyssey"
-        description="Showcasing my current and upcoming projects"
+        title="Employee Task Management"
+        description="One evolving Java project in three stages — console base, JDBC with MySQL, then architecture. Built as a master class for beginner developers."
         buttonText="View project"
-        buttonLink="/projects/smart-sparrow"
+        buttonLink="https://github.com/Neeraj-singh21/employee-task-management-jdbc"
         model={{
           type: 'laptop',
-          alt: 'Smart Sparrow lesson builder',
+          alt: 'Employee Task Management project',
           textures: [
             {
               srcSet: `${sprTexture} 1280w, ${sprTextureLarge} 2560w`,
@@ -124,13 +124,13 @@ export const Home = () => {
         sectionRef={projectTwo}
         visible={visibleSections.includes(projectTwo.current)}
         index={2}
-        title="Video game progress tracking"
-        description="Design and development for a video game tracking app built in React Native"
+        title="My DSA Journey"
+        description="Daily data structures and algorithms practice in Java — patterns, time complexity and clean implementations, documented day by day."
         buttonText="View website"
-        buttonLink="https://github.com/Neeraj-singh21"
+        buttonLink="https://github.com/Neeraj-singh21/My-Dsa_Journey"
         model={{
           type: 'phone',
-          alt: 'App login screen',
+          alt: 'DSA practice in Java',
           textures: [
             {
               srcSet: `${gamestackTexture} 375w, ${gamestackTextureLarge} 750w`,
@@ -148,13 +148,13 @@ export const Home = () => {
         sectionRef={projectThree}
         visible={visibleSections.includes(projectThree.current)}
         index={3}
-        title="Policy adminstration"
-        description="Increasing the amount of collaboration in Slice, an app for biomedical imaging"
+        title="Java Spring Gradle Lab"
+        description="Hands-on experiments with Spring Boot and Gradle — configuration, REST APIs and backend best practices."
         buttonText="View project"
-        buttonLink="/projects/slice"
+        buttonLink="https://github.com/Neeraj-singh21/Java-Spring-Gradle-Lab"
         model={{
           type: 'laptop',
-          alt: 'Annotating a biomedical image in the Slice app',
+          alt: 'Spring Boot experiments',
           textures: [
             {
               srcSet: `${sliceTexture} 800w, ${sliceTextureLarge} 1920w`,
