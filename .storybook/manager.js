@@ -6,6 +6,6 @@ addons.setConfig({
     ...themes.dark,
     brandImage: './icon.svg',
     brandTitle: 'Neeraj Singh Components',
-    brandUrl: 'https://Neeraj w.com',
+    brandUrl: 'https://neeraj-portfolio.pages.dev',
   },
 });

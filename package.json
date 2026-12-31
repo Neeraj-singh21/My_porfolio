@@ -1,8 +1,8 @@
 {
   "name": "portfolio",
-  "homepage": "https://Neeraj w.com",
+  "homepage": "https://neeraj-portfolio.pages.dev",
   "description": "Portfolio site for Neeraj Singh",
-  "repository": "https://github.com/Neeraj MW/portfolio.git",
+  "repository": "https://github.com/Neeraj-singh21/My_porfolio.git",
   "author": "Neeraj Singh",
   "sideEffects": false,
   "type": "module",

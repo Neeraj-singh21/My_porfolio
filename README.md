@@ -3,9 +3,9 @@
 </p>
 <h1 align="center">Personal portfolio</h1>
 
-[![Site preview](/public/site-preview.png)](https://Neeraj w.com)
+[![Site preview](/public/site-preview.png)](https://neeraj-portfolio.pages.dev)
 
-My design portfolio to showcase a few projects. Built with [Remix](https://remix.run/), [Three.js](https://threejs.org/), and [Framer Motion](https://www.framer.com/motion/). View the [live site](https://Neeraj w.com) or check out a live version of the [components storybook](https://storybook.Neeraj w.com).
+My design portfolio to showcase a few projects. Built with [Remix](https://remix.run/), [Three.js](https://threejs.org/), and [Framer Motion](https://www.framer.com/motion/). View the [live site](https://neeraj-portfolio.pages.dev) or check out a live version of the [components storybook](https://neeraj-portfolio.pages.dev).
 
 ## Install & run
 
