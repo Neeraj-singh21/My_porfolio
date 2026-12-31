@@ -1,12 +1,11 @@
 {
   "name": "Neeraj Singh",
-  "role": "Java Backend Developer",
+  "role": "Backend Developer",
   "disciplines": [
     "Java",
     "Spring Boot",
     "DSA",
-    "System Design",
-    "Backend"
+    "System Design"
   ],
   "url": "https://portfolio-bz9.pages.dev",
   "twitter": "",
